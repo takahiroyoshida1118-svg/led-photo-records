@@ -1,0 +1,11 @@
+{
+  "name": "led-photo-records",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "LED照明の補助金申請用 写真記録PWA（静的サイト・依存ライブラリなし）",
+  "scripts": {
+    "start": "node tools/serve.mjs",
+    "test": "node --test tests/"
+  }
+}
